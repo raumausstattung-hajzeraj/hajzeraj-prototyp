@@ -383,7 +383,7 @@ hinter der Arbeit.
 |---|---|
 | Enver Hajzeraj | Geschäftsführer / Inhaber |
 | Senior Hajzeraj | Gründer |
-| Katarina Özkan | Personal Assistant |
+| Katarina Özkan | Büroleitung & Assistenz der Geschäftsführung |
 | Bedri Begu | Spezialist für Fußböden |
 | Sami Hisenaj | Spezialist für Fußböden |
 | Sigmund Ajzeraj | Spezialist für Fußböden |
