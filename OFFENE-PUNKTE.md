@@ -48,9 +48,9 @@ Zeichen: `[ ]` = offen · `[x]` = erledigt · `[-]` = bewusst weggelassen
 
 - [x] **8. Neue Teamfotos.** Sobald die neuen Mitarbeiterfotos da sind: einfach ins Chatfenster ziehen und dazuschreiben, wer drauf ist. Claude tauscht sie aus.
 
-- [ ] **9. Echte Projektfotos (Wunsch).** Die großen Stimmungsbilder (z. B. der Raum mit dem grünen Sessel) sind KI-Beispielbilder und unten rechts mit „Beispielbild“ markiert. Schöne, eigene Projektfotos machen die Seite noch echter.
+- [x] **9. Echte Projektfotos (Wunsch).** Die großen Stimmungsbilder (z. B. der Raum mit dem grünen Sessel) sind KI-Beispielbilder und unten rechts mit „Beispielbild“ markiert. Schöne, eigene Projektfotos machen die Seite noch echter.
   → *Kachu:* gute Fotos von fertigen Projekten sammeln (gerne vom Fotografen) und Claude geben.
-  ✓ Teilweise erledigt: Kacheln auf der Startseite und alle Bilder auf „Leistungen“ zeigen jetzt echte Referenzfotos. Offen: nur noch das große Titelbild der Startseite (KI-Beispielbild) – dafür ein schönes Foto eines fertigen Projekts, z. B. von Mario Bella.
+  ✓ Erledigt: Alle KI-Beispielbilder ersetzt. Kacheln und „Leistungen“ mit Referenzfotos; Titelbild und ein zweites Bild auf der Startseite sowie Referenz Nr. 42 mit Profi-Fotos vom Lokschuppen (Fotograf Soufiane Talhaoui, Erlaubnis von Fotograf und Taunussparkasse liegt laut Kachu vor). Weitere Lokschuppen-Fotos sind vorhanden.
 
 ## C · Rechtliches (vor dem echten Start wichtig)
 
