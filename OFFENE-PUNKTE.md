@@ -51,6 +51,7 @@ Zeichen: `[ ]` = offen · `[x]` = erledigt · `[-]` = bewusst weggelassen
 - [x] **9. Echte Projektfotos (Wunsch).** Die großen Stimmungsbilder (z. B. der Raum mit dem grünen Sessel) sind KI-Beispielbilder und unten rechts mit „Beispielbild“ markiert. Schöne, eigene Projektfotos machen die Seite noch echter.
   → *Kachu:* gute Fotos von fertigen Projekten sammeln (gerne vom Fotografen) und Claude geben.
   ✓ Erledigt: Alle KI-Beispielbilder ersetzt. Kacheln und „Leistungen“ mit Referenzfotos; Titelbild und ein zweites Bild auf der Startseite sowie Referenz Nr. 42 mit Profi-Fotos vom Lokschuppen (Fotograf Soufiane Talhaoui, Erlaubnis von Fotograf und Taunussparkasse liegt laut Kachu vor). Weitere Lokschuppen-Fotos sind vorhanden.
+  → Kommt noch: Fotos von Mario Bella von der Baustelle Taunussparkasse Oberursel (Referenz Nr. 43), voraussichtlich in der Woche ab 14.12.2026. Bildnachweis „Mario Bella“ im Impressum ergänzen.
 
 ## C · Rechtliches (vor dem echten Start wichtig)
 
