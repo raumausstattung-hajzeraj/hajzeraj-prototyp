@@ -50,6 +50,7 @@ Zeichen: `[ ]` = offen · `[x]` = erledigt · `[-]` = bewusst weggelassen
 
 - [ ] **9. Echte Projektfotos (Wunsch).** Die großen Stimmungsbilder (z. B. der Raum mit dem grünen Sessel) sind KI-Beispielbilder und unten rechts mit „Beispielbild“ markiert. Schöne, eigene Projektfotos machen die Seite noch echter.
   → *Kachu:* gute Fotos von fertigen Projekten sammeln (gerne vom Fotografen) und Claude geben.
+  ✓ Teilweise erledigt: Kacheln auf der Startseite und alle Bilder auf „Leistungen“ zeigen jetzt echte Referenzfotos. Offen: nur noch das große Titelbild der Startseite (KI-Beispielbild) – dafür ein schönes Foto eines fertigen Projekts, z. B. von Mario Bella.
 
 ## C · Rechtliches (vor dem echten Start wichtig)
 
